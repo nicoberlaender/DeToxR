@@ -92,19 +92,3 @@ python scripts/run_bootstrap_ci.py \
   --output-dir evaluation \
   --n-iterations 10000
 ```
-
-## Citation
-
-If you use this code, please cite the DeToxR paper:
-
-```bibtex
-@misc{oberländer2026learningdiagnosticreasoningdecision,
-      title={Learning Diagnostic Reasoning for Decision Support in Toxicology}, 
-      author={Nico Oberländer and David Bani-Harouni and Tobias Zellner and Nassir Navab and Florian Eyer and Matthias Keicher},
-      year={2026},
-      eprint={2603.29608},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2603.29608}, 
-}
-```
