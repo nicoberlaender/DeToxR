@@ -1,0 +1,14 @@
+torch==2.10.0+cu129
+transformers==4.57.6
+peft==0.18.1
+trl==0.23.0
+datasets==4.3.0
+accelerate==1.11.0
+pandas==2.3.3
+numpy==2.2.6
+scikit-learn==1.7.2
+openpyxl==3.1.5
+PyYAML==6.0.3
+tqdm==4.67.1
+wandb==0.22.3
+vllm==0.11.2
